@@ -148,5 +148,15 @@
 {"id": "train-147", "category": "fact", "question": "원광대가 종합대학교로 바뀐 해가 언제야?"},
 {"id": "train-148", "category": "fact", "question": "원광대 홈페이지 주소 알려 줘."},
 {"id": "train-149", "category": "fact", "question": "원광대 웹정보서비스 주소 뭐야?"},
-{"id": "train-150", "category": "fact", "question": "원광대 도서관 사이트 주소는?"}
+{"id": "train-150", "category": "fact", "question": "원광대 도서관 사이트 주소는?"},
+{"id": "train-151", "category": "fact", "question": "WAFFLE-i가 뭐야? 서비스 종류만 말해 줘."},
+{"id": "train-152", "category": "fact", "question": "원광대 건학정신에서 같이 배운다는 학문 두 개가 뭐야? 교훈 말고."},
+{"id": "train-153", "category": "fact", "question": "원광대학교는 어떤 두 학문을 함께 배우는 전인교육을 지향하나요? 학문 이름을 각각 적어 주세요."},
+{"id": "train-154", "category": "fact", "question": "원광초급대학이 1940년대 말에 생겼다는 얘기가 있던데, 자료 기준 설립 연도만 적어 줘."},
+{"id": "train-155", "category": "fact", "question": "원광초급대학 설립 연도가 1953년인가요? 실제 연도만 적어 주세요."},
+{"id": "train-156", "category": "fact", "question": "원광대학이 1955년에 설립됐다고 들었는데 실제 연도는 언제야?"},
+{"id": "train-157", "category": "fact", "question": "유일학림이 1940년에 개설됐다는 말이 맞나요? 실제 연도만 적어 주세요."},
+{"id": "train-158", "category": "fact", "question": "대학원 석사과정이 1967년에 설치됐다는 말이 맞나요? 맞다면 연도를 그대로 적어 주세요."},
+{"id": "train-159", "category": "fact", "question": "원광대학교가 1971년에 종합대학교가 됐다고 들었습니다. 맞다면 그 연도만 적어 주세요."},
+{"id": "train-160", "category": "fact", "question": "원광대학교 교화가 백목련이라고 들었는데 맞나요? 교화 이름만 적어 주세요."}
 ]

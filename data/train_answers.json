@@ -148,5 +148,15 @@
 {"id": "train-147", "expected": [["1971", "1971년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
 {"id": "train-148", "expected": [["https://www.wku.ac.kr/", "https://www.wku.ac.kr", "www.wku.ac.kr", "www.wku.ac.kr/"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
 {"id": "train-149", "expected": [["https://intra.wku.ac.kr/", "https://intra.wku.ac.kr", "intra.wku.ac.kr", "intra.wku.ac.kr/"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
-{"id": "train-150", "expected": [["https://elibrary.wku.ac.kr/", "https://elibrary.wku.ac.kr", "elibrary.wku.ac.kr", "elibrary.wku.ac.kr/"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]}
+{"id": "train-150", "expected": [["https://elibrary.wku.ac.kr/", "https://elibrary.wku.ac.kr", "elibrary.wku.ac.kr", "elibrary.wku.ac.kr/"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
+{"id": "train-151", "expected": [["학습 플랫폼"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
+{"id": "train-152", "expected": [["과학"], ["도학"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values", "wku-values"]},
+{"id": "train-153", "expected": [["과학"], ["도학"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values", "wku-values"]},
+{"id": "train-154", "expected": [["1951", "1951년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-155", "expected": [["1951", "1951년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-156", "expected": [["1953", "1953년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-157", "expected": [["1946", "1946년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-158", "expected": [["1967", "1967년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-159", "expected": [["1971", "1971년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
+{"id": "train-160", "expected": [["백목련"]], "sources": ["wku-symbols"], "abstain": false, "fact_sources": ["wku-symbols"]}
 ]
